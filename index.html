@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxora - Luxury Accessories</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="nav-container">
+        <div class="logo">Luxora</div>
+        
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <div class="nav-icons">
+          <a href="#"><i class="fas fa-search"></i></a>
+          <a href="#"><i class="fas fa-user"></i></a>
+          <a href="#"><i class="fas fa-heart"></i></a>
+          <a href="#">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <video class="hero-video" autoplay muted loop>
+      <source src="../media/hero.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-content">
+      <h1>Experience the Art of Luxury</h1>
+      <p>Indulge in our exquisite collection of fine jewelry and accessories from world-renowned luxury brands.</p>
+      <a href="#products" class="btn">Shop Collection</a>
+      <a href="#about" class="btn btn-outline">Discover More</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>The Luxora Experience</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Timeless Elegance, Modern Sophistication</h3>
+          <p>Luxora is more than a shopping destination; it's a gateway to a world of refined craftsmanship and unparalleled luxury. We curate the finest pieces from iconic brands like Tiffany & Co., Cartier, and Swarovski to bring you a collection that embodies elegance and exclusivity.</p>
+          <p>Our commitment to excellence ensures that each piece in our collection meets the highest standards of quality and design. Whether you're celebrating a special moment or simply indulging in life's finer things, Luxora offers an experience that transcends ordinary shopping.</p>
+          <p>Join our community of discerning individuals who appreciate the artistry and heritage behind each piece. At Luxora, luxury isn't just a purchase—it's a lifestyle.</p>
+        </div>
+        <div class="about-image">
+          <img src="../media/luxury-jewelry.jpg" alt="Luxury Jewelry">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Collections</h2>
+      </div>
+      <div class="category-grid">
+        <div class="category-card">
+          <img src="../media/rings-category.jpg" alt="Rings Collection">
+          <div class="category-info">
+            <h3>Rings</h3>
+            <p>Engagement, Statement & Stackable Rings</p>
+            <a href="products/rings.html" class="btn">Explore</a>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="../media/bracelets-category.jpg" alt="Bracelets Collection">
+          <div class="category-info">
+            <h3>Bracelets</h3>
+            <p>Iconic, Bangles & Chain Bracelets</p>
+            <a href="products/bracelets.html" class="btn">Explore</a>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="../media/necklaces-category.jpg" alt="Necklaces Collection">
+          <div class="category-info">
+            <h3>Necklaces</h3>
+            <p>Pendants, Statement & Chokers</p>
+            <a href="products/necklaces.html" class="btn">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Products</h2>
+      </div>
+      
+      <div class="product-tabs">
+        <button class="tab-btn active" data-tab="new-arrivals">New Arrivals</button>
+        <button class="tab-btn" data-tab="best-sellers">Best Sellers</button>
+        <button class="tab-btn" data-tab="exclusive">Exclusive</button>
+      </div>
+      
+      <div class="tab-content active" id="new-arrivals">
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-setting.jpg" alt="Tiffany Setting">
+              <span class="product-badge">New</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Tiffany Setting</h3>
+              <p class="product-price">$8,500</p>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-solitaire.jpg" alt="Cartier Solitaire">
+              <span class="product-badge">New</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Cartier Solitaire 1895</h3>
+              <p class="product-price">$12,300</p>
+            </div>
+          </div>
+          
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/swarovski-halo.jpg" alt="Swarovski Crystal Halo">
+              <span class="product-badge">New</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Swarovski</p>
+              <h3 class="product-name">Crystal Halo Ring</h3>
+              <p class="product-price">$450</p>
+            </div>
+          </div>
+          
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-classic.jpg" alt="Tiffany Classic">
+              <span class="product-badge">New</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Tiffany Classic</h3>
+              <p class="product-price">$6,200</p>
+            </div>
+          </div>
+          
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-juste-un-clou.jpg" alt="Cartier Juste un Clou Ring">
+              <span class="product-badge">New</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Juste un Clou Ring</h3>
+              <p class="product-price">$7,800</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="tab-content" id="best-sellers">
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-love-bracelet.jpg" alt="Cartier Love Bracelet">
+              <span class="product-badge">Best Seller</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Love Bracelet</h3>
+              <p class="product-price">$6,900</p>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-heart-pendant.jpg" alt="Tiffany Heart Tag Pendant">
+              <span class="product-badge">Best Seller</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Heart Tag Pendant</h3>
+              <p class="product-price">$450</p>
+            </div>
+          </div>
+          
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-trinity-ring.jpg" alt="Cartier Trinity Ring">
+              <span class="product-badge">Best Seller</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Trinity Ring</h3>
+              <p class="product-price">$3,200</p>
+            </div>
+          </div>
+          
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/swarovski-tennis-bracelet.jpg" alt="Swarovski Tennis Crystal Bracelet">
+              <span class="product-badge">Best Seller</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Swarovski</p>
+              <h3 class="product-name">Tennis Crystal Bracelet</h3>
+              <p class="product-price">$380</p>
+            </div>
+          </div>
+          
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-atlas-ring.jpg" alt="Tiffany Atlas Ring">
+              <span class="product-badge">Best Seller</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Atlas Ring</h3>
+              <p class="product-price">$2,900</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="tab-content" id="exclusive">
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-panthere-necklace.jpg" alt="Cartier Panthère Necklace">
+              <span class="product-badge">Exclusive</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Panthère Necklace</h3>
+              <p class="product-price">$28,500</p>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-victoria-necklace.jpg" alt="Tiffany Victoria Necklace">
+              <span class="product-badge">Exclusive</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Victoria Necklace</h3>
+              <p class="product-price">$18,700</p>
+            </div>
+          </div>
+          
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/cartier-cactus.jpg" alt="Cartier Cactus de Cartier">
+              <span class="product-badge">Exclusive</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cartier</p>
+              <h3 class="product-name">Cactus de Cartier</h3>
+              <p class="product-price">$15,300</p>
+            </div>
+          </div>
+          
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/swarovski-mesh-necklace.jpg" alt="Swarovski Crystal Mesh Necklace">
+              <span class="product-badge">Exclusive</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Swarovski</p>
+              <h3 class="product-name">Crystal Mesh Necklace</h3>
+              <p class="product-price">$680</p>
+            </div>
+          </div>
+          
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="../media/tiffany-paloma-picasso.jpg" alt="Tiffany Paloma Picasso Bangle">
+              <span class="product-badge">Exclusive</span>
+              <div class="product-actions">
+                <a href="#" class="action-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" class="action-btn"><i class="fas fa-shopping-bag"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Tiffany & Co.</p>
+              <h3 class="product-name">Paloma Picasso Bangle</h3>
+              <p class="product-price">$8,900</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <h2>Client Testimonials</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Luxora offers an unparalleled shopping experience. The craftsmanship of their pieces is absolutely exquisite. I've never been disappointed with any purchase."</p>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img src="../media/client1.jpg" alt="Client 1">
+            </div>
+            <div class="author-info">
+              <h4>Victoria Reynolds</h4>
+              <p>Interior Designer</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The attention to detail and quality of service at Luxora is exceptional. Their collection of Cartier pieces is the best I've seen anywhere."</p>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img src="../media/client2.jpg" alt="Client 2">
+            </div>
+            <div class="author-info">
+              <h4>Elizabeth Morgan</h4>
+              <p>Business Executive</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <p class="testimonial-text">"I purchased my engagement ring from Luxora and it was the perfect experience. The staff helped me select the most beautiful Tiffany setting."</p>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img src="../media/client3.jpg" alt="Client 3">
+            </div>
+            <div class="author-info">
+              <h4>Olivia Bennett</h4>
+              <p>Art Curator</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p>Our luxury consultants are available to assist you with any inquiries about our collections or services. Please reach out to us using the contact form or visit our flagship boutique.</p>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Flagship Boutique</h4>
+              <p>123 Luxury Avenue, Beverly Hills, CA 90210</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (310) 555-7890</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>concierge@luxora.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Hours</h4>
+              <p>Monday-Saturday: 10am - 7pm<br>Sunday: 12pm - 5pm</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="form-control" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Luxora</h4>
+          <p>Luxora is a premier destination for luxury accessories, offering exquisite pieces from world-renowned brands like Tiffany & Co., Cartier, and Swarovski.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#categories">Collections</a></li>
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="products/rings.html">Rings</a></li>
+            <li><a href="products/bracelets.html">Bracelets</a></li>
+            <li><a href="products/necklaces.html">Necklaces</a></li>
+            <li><a href="#">Earrings</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Luxora. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
