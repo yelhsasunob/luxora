@@ -39,6 +39,30 @@
     </div>
   </header>
 
+  <!-- Add this right after your closing </header> tag -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-overlay-content">
+    <button class="close-search" id="closeSearch">&times;</button>
+    <div class="search-container">
+      <input type="text" class="search-input" id="searchInput" placeholder="Search for jewelry, brands, or categories...">
+      <button class="search-button" id="searchButton">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+    <div class="search-results" id="searchResults">
+      <div class="search-loading" id="searchLoading" style="display: none;">
+        <i class="fas fa-spinner fa-spin"></i> Searching...
+      </div>
+      <div class="search-results-container" id="searchResultsContainer"></div>
+      <div class="no-search-results" id="noSearchResults" style="display: none;">
+        <i class="fas fa-search"></i>
+        <p>No results found. Try a different search term.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
   <!-- Category Hero -->
   <section class="hero" style="height: 50vh;">
     <div class="hero-content">

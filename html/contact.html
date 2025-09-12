@@ -27,8 +27,40 @@
         </nav>
         
         <div class="nav-icons">
-          <a href="#"><i class="fas fa-search"></i></a>
-          <a href="#"><i class="fas fa-user"></i></a>
+          <a href="#" class="search-trigger"><i class="fas fa-search"></i></a>
+<div class="user-menu">
+  <button class="user-menu-toggle" id="userMenuToggle">
+    <i class="fas fa-user"></i>
+  </button>
+  <div class="user-dropdown" id="userDropdown">
+    <div class="user-dropdown-header">
+      <div class="user-avatar">
+        <i class="fas fa-user-circle"></i>
+      </div>
+      <div class="user-info">
+        <div class="user-name" id="userName">Guest User</div>
+        <div class="user-email" id="userEmail">Not logged in</div>
+      </div>
+    </div>
+    <div class="user-dropdown-menu">
+      <a href="login.html" class="dropdown-item" id="loginLink">
+        <i class="fas fa-sign-in-alt"></i> Login
+      </a>
+      <a href="register.html" class="dropdown-item" id="registerLink">
+        <i class="fas fa-user-plus"></i> Register
+      </a>
+      <a href="profile.html" class="dropdown-item" id="profileLink" style="display: none;">
+        <i class="fas fa-user"></i> My Profile
+      </a>
+      <a href="order-history.html" class="dropdown-item" id="ordersLink" style="display: none;">
+        <i class="fas fa-shopping-bag"></i> Order History
+      </a>
+      <a href="#" class="dropdown-item" id="logoutLink" style="display: none;">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </a>
+    </div>
+  </div>
+</div>
           <a href="#"><i class="fas fa-heart"></i></a>
           <a href="#">
             <i class="fas fa-shopping-bag"></i>
@@ -38,6 +70,29 @@
       </div>
     </div>
   </header>
+
+   <!-- Add this right after your closing </header> tag -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-overlay-content">
+    <button class="close-search" id="closeSearch">&times;</button>
+    <div class="search-container">
+      <input type="text" class="search-input" id="searchInput" placeholder="Search for jewelry, brands, or categories...">
+      <button class="search-button" id="searchButton">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+    <div class="search-results" id="searchResults">
+      <div class="search-loading" id="searchLoading" style="display: none;">
+        <i class="fas fa-spinner fa-spin"></i> Searching...
+      </div>
+      <div class="search-results-container" id="searchResultsContainer"></div>
+      <div class="no-search-results" id="noSearchResults" style="display: none;">
+        <i class="fas fa-search"></i>
+        <p>No results found. Try a different search term.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
   <!-- Contact Section (expanded) -->
   <section class="contact" style="padding-top: 140px;">

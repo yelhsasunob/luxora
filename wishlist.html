@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Wishlist | Luxora</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/wishlist.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header (same as index.html) -->
+  <header>
+    <div class="container">
+      <div class="nav-container">
+        <div class="logo">Luxora</div>
+        
+        <nav>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#testimonials">Testimonials</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <div class="nav-icons">
+          <a href="#" class="search-trigger"><i class="fas fa-search"></i></a>
+          <div class="user-menu">
+            <button class="user-menu-toggle" id="userMenuToggle">
+              <i class="fas fa-user"></i>
+            </button>
+            <div class="user-dropdown" id="userDropdown">
+              <!-- Content will be dynamically inserted -->
+            </div>
+          </div>
+          <a href="wishlist.html" class="wishlist-link">
+            <i class="fas fa-heart"></i>
+            <span class="wishlist-count">0</span>
+          </a>
+          <a href="cart.html">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="index.html">Home</a> / <span>My Wishlist</span>
+    </div>
+  </div>
+
+  <!-- Wishlist Section -->
+  <section class="wishlist-section">
+    <div class="container">
+      <div class="wishlist-header">
+        <h1>My Wishlist</h1>
+        <p>Save your favorite pieces for later</p>
+      </div>
+      
+      <div id="wishlistContent">
+        <!-- Wishlist items will be dynamically inserted here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (same as index.html) -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Luxora</h4>
+          <p>Luxora is a premier destination for luxury accessories, offering exquisite pieces from world-renowned brands like Tiffany & Co., Cartier, and Swarovski.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html#categories">Collections</a></li>
+            <li><a href="index.html#products">New Arrivals</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="products/rings.html">Rings</a></li>
+            <li><a href="products/bracelets.html">Bracelets</a></li>
+            <li><a href="products/necklaces.html">Necklaces</a></li>
+            <li><a href="#">Earrings</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Luxora. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../js/script.js"></script>
+  <script src="../js/wishlist.js"></script>
+</body>
+</html>
